@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-midnight-intelligence.svg" alt="Abderrahim Neji — Software & Data Engineering" width="100%">
+  <img src="assets/hero-banner.svg" alt="Abderrahim Neji — AI / ML Engineer" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Abderrahim Neji 👋</h1>
@@ -21,7 +21,7 @@
 ## 🧭 About me
 
 - 🎓 Software & Data Engineering student, focused on **applied AI and intelligent applications**
-- 🤖 Currently building **multi-agent systems with guardrails** (LangGraph, RAG, human-in-the-loop approvals)
+- 🤖 Currently building **multi-agent systems with guardrails** (LangGraph, RAG, human-in-the-loop approvals) and **on-device computer vision** (TariqMap)
 - 🔍 I care about **measurable results**: evaluation metrics, tests, CI and reproducible Docker setups
 - 🌍 Languages: Arabic · French · English
 - 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/abderrahim-neji)
@@ -42,32 +42,40 @@ Supervised **multi-agent system** for log incident handling. An ML detector flag
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [FSB Nexus — Digital Campus](https://github.com/AbderrahimNeji/digital_campus_platform)
-Team project. **Multi-agent RAG assistant** for a university campus with **hybrid search** (pgvector + full-text, fused with RRF). Retrieval quality improved from **hit@5 0.50 → 0.90**.
+### 🛣️ [TariqMap — Road Damage Mapping](https://github.com/AbderrahimNeji/TariqMap)
+Team project. **Offline-first** mobile app that detects road damage on-device (**YOLOv8 → TFLite**, RDD2022 classes), syncs to Supabase, clusters reports with **PostGIS** and gives road authorities a dashboard to prioritise repairs. My part: authority dashboard, photo-confirmation flow, fail-closed sync, tests & CI, iOS build.
 
-`RAG` `pgvector` `PostgreSQL` `Python` `LLM agents`
+`Flutter` `TFLite` `YOLOv8` `Supabase` `PostGIS` `React` `Leaflet`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💬 [ZUPdeCO AI Copilot](https://github.com/AbderrahimNeji/Assistant_ZUPdeCO)
-**RAG copilot** embedded in a tutoring platform (web + mobile). Chats with Google Gemini, retrieves from uploaded documents and official docs, and calls the platform's REST APIs on the user's behalf.
+### 🎓 [FSB Nexus — Digital Campus](https://github.com/AbderrahimNeji/digital_campus_platform)
+Team project. **Multi-agent RAG assistant** for a university campus with **hybrid search** (pgvector + full-text, fused with RRF); retrieval improved from **hit@5 0.50 → 0.90**. My part: auth, profile, chat and document APIs, courses module and Google Classroom integration.
 
-`NestJS` `Prisma` `PostgreSQL` `Gemini` `Next.js` `React Native` `Firebase`
+`RAG` `FastAPI` `pgvector` `PostgreSQL` `Next.js`
 
 </td>
 <td width="50%" valign="top">
 
-### 🛣️ [Road Degradation Detection](https://github.com/AbderrahimNeji/FinalProjectDevops)
-**YOLOv8** detector for 4 road anomaly classes (potholes, cracks, crazing, faded markings), linked to **GPS coordinates** and shown on an interactive map. Evaluated with mAP, geolocation error and FPS.
+### 💬 [ZUPdeCO AI Copilot](https://github.com/AbderrahimNeji/Assistant_ZUPdeCO)
+Internship project. **RAG copilot** embedded in a tutoring platform (web + mobile). Chats with Google Gemini, retrieves from uploaded documents and official docs, and calls the platform's REST APIs on the user's behalf.
+
+`NestJS` `Prisma` `PostgreSQL` `Gemini` `Next.js` `React Native`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚧 [Road Degradation Detection](https://github.com/AbderrahimNeji/FinalProjectDevops)
+**YOLOv8** detector for 4 road anomaly classes (potholes, cracks, crazing, faded markings), linked to GPS coordinates and shown on an interactive map, with tests and Docker.
 
 `YOLOv8` `OpenCV` `PyTorch` `Leaflet.js` `Docker`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🫒 [Smart Olive Grove (IoT + ML)](https://github.com/AbderrahimNeji/OliveGrove_IOT)
@@ -76,12 +84,22 @@ Arduino sensors (soil moisture, temperature, rainfall) streamed via the Web Seri
 `Arduino` `Node.js` `Express` `MongoDB` `scikit-learn`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌫️ [Nafas Scan — Air Quality](https://github.com/AbderrahimNeji/air-aware-scan)
 Air-quality and urban-environment dashboard for Tunisian cities, with an **AI chat** and **photo analysis** running on Supabase Edge Functions.
 
 `React` `TypeScript` `Tailwind` `Supabase` `Vitest`
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 [Attendance Management App](https://github.com/AbderrahimNeji/Gestion-Absence-Flutter-App)
+Flutter app for admin, teacher and student attendance flows, backed by a PHP/MySQL REST API.
+
+`Flutter` `Dart` `PHP` `MySQL`
 
 </td>
 </tr>
